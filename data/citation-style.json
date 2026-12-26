@@ -426,7 +426,8 @@
           "example": [
             "<span class=\"smallcaps\">Michel Foucault</span>, <span class=\"smallcaps\">Discipline and Punish</span> 30-31 (Alan Sheridan trans., 2nd ed. 1995) (1975).",
             "<span class=\"smallcaps\">Karl Marx</span> &amp; <span class=\"smallcaps\">Frederich Engels</span>, <span class=\"smallcaps\">The Communist Manifesto</span> (Joseph Katz ed., Samuel Moore trans., 1964) (1848)."
-          ]
+          ],
+          "webNote": "第 2 則範例的恩格斯名字拼作「Frederich」，是該英文版書籍原本的拼法，並非誤植。"
         },
         {
           "code": "3.9",
