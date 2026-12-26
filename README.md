@@ -56,7 +56,6 @@ import style from 'taiwan-law-journals-citation-data/citation-style.json' with {
 - 〈7. 致謝〉一章未納入。
 - 少數文字經過整理，不是逐字照錄：3.4 與 3.6 的方括號說明改列為獨立一項；5.3、5.7 的組別名稱調整了標點。
 - 部分標點未逐字保留原文，例如直引號改為彎引號、補上句末句號。
-- `docs/DIFF.md` 所列「各版共有的問題」，尚未全部反映於 `corrections`。
 
 ## 版本
 
