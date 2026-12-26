@@ -548,20 +548,33 @@
         {
           "code": "4.4",
           "name": "書籍",
-          "description": "惟非連續編號之段碼，亦即同一書籍中有不只一個段碼1，請一併標示章節數。",
+          "description": [
+            "作者姓氏, 完整書名, 版次（初版無必要）, 年份, S. 引用頁或段碼（Rn.、Rz.等）.",
+            "惟非連續編號之段碼，亦即同一書籍中有不只一個段碼1，請一併標示章節數。"
+          ],
           "example": [
             "Müller, Juristische Methodik, 6. Aufl., 1995, S. 10 ff.",
             "Hufen, Staatsrecht II Grundrechte, 9. Aufl., 2021, § 39 Rn. 4."
+          ],
+          "corrections": [
+            {
+              "field": "description",
+              "original": "請一併標示章節數）。",
+              "corrected": "請一併標示章節數。",
+              "reason": "句末的右括號沒有相對應的左括號，應屬衍文。"
+            }
           ]
         },
         {
           "code": "4.5",
           "name": "專書論文",
+          "description": "作者姓氏, 完整文章名, in: 編者 (Hrsg.), 完整書名, 冊數, 版次（初版無必要）, 年份, S. 引用頁或段碼（Rn.、Rz.等，惟非連續編號之段碼，亦即同一文章中有不只一個段碼1，請一併標示章節數）.",
           "example": "Stern, Die Grundrechte und ihre Schranken, in: Badura/Dreier (Hrsg.), Festschrift 50 Jahre Bundesverfassungsgericht, Bd. II, 2001, S. 7-15."
         },
         {
           "code": "4.6",
           "name": "期刊論文",
+          "description": "作者姓氏, 完整文章名, 期刊縮寫+年份, （期數、卷數尊重作者）, S. 引用頁（如欲引用該頁註腳，則應另外標示Fn. xx）.",
           "example": [
             "Lang/Englisch, Zur Verfassungswidrigkeit der neuen Mindestbesteuerung, StuW 2005, S. 3-24.",
             "Ruland, Das Grundgesetz und die Entwicklung des Rentenversicherungsrechts, NZS 2010, S. 122 f., Fn. 10."
@@ -570,7 +583,7 @@
         {
           "code": "4.7",
           "name": "註釋書",
-          "description": "書名可寫法規名稱縮寫，應後綴Kommentar。若有慣用縮寫的註釋書，如慕尼黑註釋書MüKo，亦得採用。",
+          "description": "作者姓氏, in: 編者（全部列出，如果沒有主編就不用列）, 書名（可寫法規名稱縮寫，應後綴Kommentar。若有慣用縮寫的註釋書，如慕尼黑註釋書MüKo，亦得採用）, 版次, 增修次數（Stand: Lfg.）或年份, 條號+段碼（Rn.或Rz.等）.",
           "example": [
             "Klein, in: Maunz/Dürig, Grundgesetz Kommentar, Bd. III, Stand: Lfg. 38 März 2001, Art. 21 Rn. 188 ff.",
             "Mayen, in: Scheurle/Mayen, TKG Kommentar, 2. Aufl., 2008, § 21 Rn. 18.",
@@ -580,12 +593,17 @@
         {
           "code": "4.8",
           "name": "前註",
-          "description": "不區分是否緊鄰前註。如前註為註釋書等多人合著作品，而後一註腳中欲引用段落之作者與前註不同者，則以「後註作者姓氏 (Fn. xxx), 引用頁或段碼.」方式引用。",
+          "description": [
+            "不區分是否緊鄰前註。",
+            "作者姓氏 (Fn. xxx), S. 引用頁或段碼（Rn.、Rz.等，惟非連續編號之段碼，亦即同一文章中有不只一個段碼1，請一併標示章節數）.",
+            "如前註為註釋書等多人合著作品，而後一註腳中欲引用段落之作者與前註不同者，則以「後註作者姓氏 (Fn. xxx), 引用頁或段碼.」方式引用。"
+          ],
           "example": "Alexy (Fn. 1), S. 55."
         },
         {
           "code": "4.9",
           "name": "轉引著",
+          "description": "文獻一轉引自文獻二.",
           "example": "Weber, Die Dienst- und Leistungspflichten der Deutschen, 1943, S. 88. <span lang=\"zh-Hant-TW\">轉引自</span>Jakob, Sonderabgaben-Fremdkörper im Steuerstaat?, in: Kirchhof/Offerhaus/Schöberle (Hrsg.), Steuerrecht-Verfassungsrecht-Finanzpolitik: Festschrift für Franz Klein, 1994, S. 664.",
           "corrections": [
             {
@@ -599,7 +617,10 @@
         {
           "code": "4.10",
           "name": "網頁文獻",
-          "description": "若無作者時，應改列網站名稱。",
+          "description": [
+            "作者 (年份), 文章名, in 網址 (最後瀏覽日：年/月/日).",
+            "若無作者時，應改列網站名稱。"
+          ],
           "example": "Bundesverfassungsgericht (2025), Meilensteine in der Geschichte des Bundesverfassungsgerichts, in https://www.bundesverfassungsgericht.de/DE/DasBundesverfassungsgericht/Geschichte/geschichte_node.html (<span lang=\"zh-Hant-TW\">最後瀏覽日：</span>2025/06/22)."
         },
         {
@@ -609,11 +630,21 @@
             {
               "code": "4.11.1",
               "name": "作者可考",
-              "example": "Locke, Hoffmann (Übers.), Euchner (Hrsg.), Zwei Abhandlungen über die Regierung (Two Treatises of Government), 1977, S. 69."
+              "description": "作者姓氏, 譯者 (Übers.), 編者 (Hrsg.), 譯本書名 (原文書名), 年份, S. 引用頁或段碼（Rn.、Rz.等，惟非連續編號之段碼，亦即同一文章中有不只一個段碼1，請一併標示章節數）.",
+              "example": "Locke, Hoffmann (Übers.), Euchner (Hrsg.), Zwei Abhandlungen über die Regierung (Two Treatises of Government), 1977, S. 69.",
+              "corrections": [
+                {
+                  "field": "description",
+                  "original": "作者姓氏，譯者",
+                  "corrected": "作者姓氏, 譯者",
+                  "reason": "此處使用全形逗號，與同一格式中其他逗號不一致，應屬誤植。"
+                }
+              ]
             },
             {
               "code": "4.11.2",
               "name": "作者不可考",
+              "description": "編者姓氏 (Hrsg.), 完整書名, Text und Übersetzung, 冊數, 版次（初版無必要）, 年份, S. 引用頁或段碼（Rn.、Rz.等，惟非連續編號之段碼，亦即同一文章中有不只一個段碼1，請一併標示章節數）.",
               "example": "Behrends/Knütel/Kupisch/Seiler (Hrsg.), Corpus Iuris Civilis, Text und Übersetzung, Bd. 2, 1995, S. 12."
             }
           ]
@@ -621,13 +652,25 @@
         {
           "code": "4.12",
           "name": "議會公報",
+          "description": "資料名稱+檔案編號, S. 引用頁.",
           "example": ["Plenarprotokoll des Bundesrates 4/2025, S. 105.", "BT-Drs. 18/9097, S. 30."]
         },
         {
           "code": "4.13",
           "name": "報紙",
-          "description": "電子報請依網頁文獻之格式。",
-          "example": "Schmidt: Der Weg zum Bachelor. Tipps für ein erfolgreiches Studium, in: Nürnberger Neuigkeiten, 2019/10/06, S. 19-23."
+          "description": [
+            "電子報請依網頁文獻之格式。",
+            "作者姓氏: 篇名, in: 報紙名, 年/月/日, S. 引用頁."
+          ],
+          "example": "Schmidt: Der Weg zum Bachelor. Tipps für ein erfolgreiches Studium, in: Nürnberger Neuigkeiten, 2019/10/06, S. 19-23.",
+          "corrections": [
+            {
+              "field": "description",
+              "original": "in : 報紙名",
+              "corrected": "in: 報紙名",
+              "reason": "冒號前有一個空格，與範例不一致，應屬誤植。"
+            }
+          ]
         },
         {
           "code": "4.14",
@@ -648,7 +691,7 @@
             {
               "code": "4.14.3",
               "name": "康德",
-              "description": "版本（通常為Akademieausgabe）+冊數（羅馬數字）, 引用頁. (行數)。著作縮寫例如：道德形上學（MS）、論永久和平（ZeF）、單純理性限度內的宗教（RGV）。",
+              "description": "著作名（通常為縮寫）, 版本（通常為Akademieausgabe）+冊數（羅馬數字）, 引用頁. (行數)。著作縮寫例如：道德形上學（MS）、論永久和平（ZeF）、單純理性限度內的宗教（RGV）。",
               "example": "MS, AA IV, 331. (5-12)"
             },
             {
