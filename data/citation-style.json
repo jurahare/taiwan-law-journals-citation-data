@@ -390,7 +390,9 @@
           "code": "3.4",
           "name": "專書論文",
           "description": [
-            "作者姓名, 文章篇名[斜體], in[斜體] 卷數[如果適用] 書名[小型大寫字] 起始頁, 引用頁 (編者姓名 ed., 出版年)","編者有2位以上時，請用eds.","作（編）者有2位以上時，作（編）者表示方式同書籍之引註方式。"
+            "作者姓名, 文章篇名[斜體], in[斜體] 卷數[如果適用] 書名[小型大寫字] 起始頁, 引用頁 (編者姓名 ed., 出版年)",
+            "編者有2位以上時，請用eds.",
+            "作（編）者有2位以上時，作（編）者表示方式同書籍之引註方式。"
           ],
           "format": "{$author}, <span class=\"italic\">{$articleTitle}</span>, <span class=\"italic\">in</span> {$volume} <span class=\"smallcaps\">{$bookTitle}</span> {$startPage}, {$pinpointPage} ({$editor} ed., {$year}).",
           "example": [
@@ -402,7 +404,8 @@
           "code": "3.5",
           "name": "期刊論文",
           "description": [
-            "作者姓名, 文章名[斜體], 期刊卷數 期刊名稱[必須縮寫、小型大寫字] 起始頁, 引用頁 (出版年).","作者有2位以上時，作者表示方式同書籍之引註方式，但無須小型大寫字。"
+            "作者姓名, 文章名[斜體], 期刊卷數 期刊名稱[必須縮寫、小型大寫字] 起始頁, 引用頁 (出版年).",
+            "作者有2位以上時，作者表示方式同書籍之引註方式，但無須小型大寫字。"
           ],
           "format": "{$author}, <span class=\"italic\">{$articleTitle}</span>, {$volume} <span class=\"smallcaps\">{$journalAbbrev}</span> {$startPage}, {$pinpointPage} ({$year}).",
           "example": [
@@ -414,7 +417,10 @@
         {
           "code": "3.6",
           "name": "前註",
-          "description": ["作者姓, <span class=\"italic\">supra</span>[斜體] note 註腳編號, at 引用頁.","作者姓字體和該註首次出現時作者名稱字體相同：例如引用書籍時作者姓名即用小型大寫字，期刊論文作者姓名則為一般體。"],
+          "description": [
+            "作者姓, <span class=\"italic\">supra</span>[斜體] note 註腳編號, at 引用頁.",
+            "作者姓字體和該註首次出現時作者名稱字體相同：例如引用書籍時作者姓名即用小型大寫字，期刊論文作者姓名則為一般體。"
+          ],
           "format": "{$authorSurname}, <span class=\"italic\">supra</span> note {$noteNumber}, at {$pinpointPage}.",
           "example": "Vogel, <span class=\"italic\">supra</span> note 10, at 1020, 1040-43, 1050."
         },
@@ -540,9 +546,7 @@
             },
             {
               "type": "複數判決引用範例",
-              "example": [
-                "BVerfG, DÖV 2008, 56, 57; DÖV 2012, 12; DÖV 2025, 56, 57."
-              ]
+              "example": ["BVerfG, DÖV 2008, 56, 57; DÖV 2012, 12; DÖV 2025, 56, 57."]
             }
           ]
         },
@@ -752,7 +756,7 @@
           "code": "5.3",
           "name": "判決",
           "description": "限於在註釋中引用時。參照<span class=\"ja-text\" lang=\"ja\">『出典』14頁</span>以下的年月日格式。判決請一律提供出處。除常用彙編以外，出處為網站或資料庫時，請參考下列範例，不按一般網路文獻格式引用。",
-          "multipleTypeExample":[
+          "multipleTypeExample": [
             {
               "type": "一般",
               "example": [
@@ -784,7 +788,7 @@
               "type": "合著",
               "example": "小野昌延・松村信夫『新・不正競争防止法概説』91頁(2011)。"
             }
-         ]
+          ]
         },
         {
           "code": "5.5",
@@ -810,7 +814,8 @@
           "code": "5.7",
           "name": "專書論文",
           "description": [
-            "一般：作者姓名「篇名」編（著）者名『書名』<span class=\"ja-text\" lang=\"ja\">N頁(発行年YYYY)</span>。","但下列特殊類型請參照範例。"
+            "一般：作者姓名「篇名」編（著）者名『書名』<span class=\"ja-text\" lang=\"ja\">N頁(発行年YYYY)</span>。",
+            "但下列特殊類型請參照範例。"
           ],
           "multipleTypeExample": [
             {
