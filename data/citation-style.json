@@ -1117,6 +1117,14 @@
               "type": "未出版碩士論文",
               "example": "N. Mathe, La fraude à la TVA, mémoire, 2011, Université Toulouse 1 Capitole, Master 2 Droit fondamental des affaires."
             }
+          ],
+          "corrections": [
+            {
+              "field": "example",
+              "original": "des af- faires",
+              "corrected": "des affaires",
+              "reason": "「未出版碩士論文」範例的 affaires 一字中間夾有連字號與空格，應屬排版斷字的殘留。"
+            }
           ]
         },
         {
