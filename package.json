@@ -1,6 +1,6 @@
 {
   "name": "taiwan-law-journals-citation-data",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Structured data of the Law Journals Citation Style Guide (法學期刊引註格式凡例)",
   "private": true,
   "type": "module",
