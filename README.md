@@ -1,8 +1,8 @@
 # 法學期刊引註格式凡例：結構化資料
 
-Structured data of the _Law Journals Citation Style Guide_ (non-official translation), jointly developed by the four TSSCI tier 1 law journals in Taiwan.
+Structured data of the _Law Journals Citation Style Guide_ (non-official translation), jointly developed by the four [TSSCI](https://www.ncl.edu.tw/en/XMDoc/Cont?XsmSId=0Q067834623618054173&SId=0Q084434995577191796&sq=) tier 1 law journals in Taiwan.
 
-本專案將臺灣四本法律學門 TSSCI 一級期刊共同制定的〈國科會人文處法律學門 TSSCI 一級期刊統一格式：法學期刊引註格式凡例（最後修訂時間：2026 年 05 月 18 日）〉（下稱《凡例》）整理為 JSON，供網站與引註工具使用。若只想查閱內容，請見[線上查閱網站](https://dev.jurahare.org/taiwan-law-journals-citation-reader)。
+本專案將臺灣四本法律學門 [TSSCI](https://www.hss.ntu.edu.tw/zh-tw/thcitssci/45) 一級期刊共同制定的〈國科會人文處法律學門 TSSCI 一級期刊統一格式：法學期刊引註格式凡例（最後修訂時間：2026 年 05 月 18 日）〉（下稱《凡例》）整理為 JSON，供網站與引註工具使用。若只想查閱內容，請見[線上查閱網站](https://dev.jurahare.org/taiwan-law-journals-citation-reader)。
 
 > 本專案不是由國科會或各期刊提供。如有疑義，請以[官方公告文件](https://drive.google.com/drive/u/0/folders/15uWIodb8D7JFNnkctlm2OcJ4TWUha6dv)為準。
 
