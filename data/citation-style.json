@@ -500,7 +500,7 @@
               "example": [
                 "Zimmermann, Frank, Die Verwertbarkeit von Auslandsbeweisen im Lichte der EncroChat-Ermittlungen, ZfIStW 2022, S. 173.",
                 "Zimmermann, Till, Die Abgrenzung von Terrorismus und Kriegsverbrechen als (völker-)strafrechtliche Herausforderung, GA 2022, S. 195.",
-                "Kirchhof, Paul, § 119 C. Sonderabgaben, in: Isensee/Kirchhof (Hrsg.), Handbuch des Staatsrechts, Band V, 3. Aufl., 2007.",
+                "Kirchhof, Paul, § 119 C. Sonderabgaben, in: Isensee/Kirchhof, Paul (Hrsg.), Handbuch des Staatsrechts, Band V, 3. Aufl., 2007.",
                 "Kirchhof, Ferdinand, Die Kooperation zwischen Bundesverfassungsgericht und Europäischen Gerichtshof. Addierung oder Optimierung des Grundrechtsschutzes?, in: Herdegen (Hrsg.), Staatsrecht und Politik. Festschrift für Roman Herzog zum 75. Geburtstag, 2009, S. 155-171.",
                 "Kirchhof, Gregor, Intertemporale Freiheitssicherung. Klimaschutz - Sozialsysteme - Staatsverschuldung. Über einen notwendigen Grundrechtsschutz in der Zeit und seine Grenzen, 2022."
               ],
@@ -516,6 +516,12 @@
                   "original": "GA 2022, 195.",
                   "corrected": "GA 2022, S. 195.",
                   "reason": "期刊論文範例的頁碼前沒有「S.」，與規則 4.6 的格式不一致。依 2026年5月18日版的德文組格式修正對照表，規則 4.6 於該次修正「為求頁碼標示統一」而加註「S.」，此處應屬漏未一併修正。"
+                },
+                {
+                  "field": "example",
+                  "original": "Isensee/Kirchhof (Hrsg.)",
+                  "corrected": "Isensee/Kirchhof, Paul (Hrsg.)",
+                  "reason": "依本條說明，作者與編者的姓氏相同時，均應標示名字。第 3 則範例的編者 Paul Kirchhof，與第 4、5 則的作者 Ferdinand Kirchhof、Gregor Kirchhof 同姓，卻只標示姓氏，與說明不一致。原文可能是因同一則引註的作者已標示「Kirchhof, Paul」而省略，惟說明並無此例外。"
                 },
                 {
                   "field": "example",
