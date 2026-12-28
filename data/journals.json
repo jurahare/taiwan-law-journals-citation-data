@@ -2,21 +2,29 @@
   {
     "id": "NTULJ",
     "name": "臺大法學論叢",
-    "sourceURI": "https://www.law.ntu.edu.tw/center/lawjournal/page/item-284"
+    "sourceURI": "https://www.law.ntu.edu.tw/center/lawjournal/page/item-284",
+    "issn": "1018-3825",
+    "doi": "10.6199/NTULJ"
   },
   {
     "id": "NCCU",
     "name": "政大法學評論",
-    "sourceURI": "http://review.law.nccu.edu.tw/zh_tw/citation"
+    "sourceURI": "http://review.law.nccu.edu.tw/zh_tw/citation",
+    "issn": "1023-9820",
+    "doi": null
   },
   {
     "id": "TULR",
     "name": "臺北大學法學論叢",
-    "sourceURI": "https://www.law.ntpu.edu.tw/admin/storage/media/LqWvS2NjgZvpONTO58LgD5ItePXnrt043l4sPU7N.pdf"
+    "sourceURI": "https://www.law.ntpu.edu.tw/admin/storage/media/LqWvS2NjgZvpONTO58LgD5ItePXnrt043l4sPU7N.pdf",
+    "issn": "1681-5939",
+    "doi": "10.6774/TULR"
   },
   {
     "id": "IIAS",
     "name": "中研院法學期刊",
-    "sourceURI": "https://publication.iias.sinica.edu.tw/journal/example.pdf"
+    "sourceURI": "https://publication.iias.sinica.edu.tw/journal/example.pdf",
+    "issn": "1995-753X",
+    "doi": null
   }
 ]
