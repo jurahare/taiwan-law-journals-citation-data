@@ -1,0 +1,22 @@
+[
+  {
+    "id": "NTULJ",
+    "name": "臺大法學論叢",
+    "sourceURI": "https://www.law.ntu.edu.tw/center/lawjournal/page/item-284"
+  },
+  {
+    "id": "NCCU",
+    "name": "政大法學評論",
+    "sourceURI": "http://review.law.nccu.edu.tw/zh_tw/citation"
+  },
+  {
+    "id": "TULR",
+    "name": "臺北大學法學論叢",
+    "sourceURI": "https://www.law.ntpu.edu.tw/admin/storage/media/LqWvS2NjgZvpONTO58LgD5ItePXnrt043l4sPU7N.pdf"
+  },
+  {
+    "id": "IIAS",
+    "name": "中研院法學期刊",
+    "sourceURI": "https://publication.iias.sinica.edu.tw/journal/example.pdf"
+  }
+]

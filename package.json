@@ -11,6 +11,7 @@
   "exports": {
     "./citation-style.json": "./data/citation-style.json",
     "./citation-format.json": "./data/citation-format.json",
+    "./journals.json": "./data/journals.json",
     "./package.json": "./package.json"
   },
   "files": [

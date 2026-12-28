@@ -12,6 +12,7 @@ Structured data of the _Law Journals Citation Style Guide_ (non-official transla
 | -------------------------------------------------------- | -------------------------------------------------------------------------- |
 | [`data/citation-style.json`](data/citation-style.json)   | 《凡例》規則，包含格式說明、範例，以及本專案所為更正或註記                 |
 | [`data/citation-format.json`](data/citation-format.json) | 以變數標記的格式樣板，由本專案自行解析，不是《凡例》原文。已凍結，不再增補 |
+| [`data/journals.json`](data/journals.json)               | 四本期刊的名稱，以及各自公告《凡例》的網址                                 |
 | [`docs/DIFF.md`](docs/DIFF.md)                           | 四本期刊各自公告的版本，與通用版的差異                                     |
 
 ## 規則的欄位
@@ -41,6 +42,14 @@ Structured data of the _Law Journals Citation Style Guide_ (non-official transla
 
 `field` 為 `example` 時，也包括 `multipleTypeExample` 中的範例。`corrected` 為陣列時，表示將原文分為相鄰的數項。
 
+## 期刊的欄位
+
+| 欄位        | 內容                                                                             |
+| ----------- | -------------------------------------------------------------------------------- |
+| `id`        | 本專案所用的代碼，供程式辨識                                                     |
+| `name`      | 期刊名稱                                                                         |
+| `sourceURI` | 該刊公告《凡例》的網址。中研院法學期刊的檔名原本就是 `example.pdf`，並非佔位文字 |
+
 ## 使用方式
 
 ```sh
@@ -59,7 +68,7 @@ import style from 'taiwan-law-journals-citation-data/citation-style.json' with {
 
 ## 版本
 
-採語意化版本：欄位的刪除、改名或意義變更為 major，新增欄位或規則為 minor，內容更正為 patch。
+採語意化版本：欄位的刪除、改名或意義變更為 major，新增檔案、欄位或規則為 minor，內容更正為 patch。
 
 ## 授權
 

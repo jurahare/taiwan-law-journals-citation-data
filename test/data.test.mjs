@@ -6,6 +6,7 @@ import { test } from 'node:test'
 const read = (name) => JSON.parse(readFileSync(new URL(`../data/${name}`, import.meta.url), 'utf8'))
 const style = read('citation-style.json')
 const { format } = read('citation-format.json')
+const journals = read('journals.json')
 
 const RULE_KEYS = [
   'code',
@@ -132,4 +133,14 @@ test('format templates belong to existing rules', () => {
     assert.ok(codes.has(code), `unknown rule ${code}`)
     assert.ok(isText(value), code)
   }
+})
+
+test('journals have the expected fields and unique ids', () => {
+  for (const journal of journals) {
+    assert.deepEqual(Object.keys(journal), ['id', 'name', 'sourceURI'], journal.id)
+    assert.match(journal.id, /^[A-Z]+$/)
+    assert.ok(isText(journal.name), journal.id)
+    assert.match(journal.sourceURI, /^https?:\/\//, journal.id)
+  }
+  assert.equal(new Set(journals.map(({ id }) => id)).size, journals.length)
 })
