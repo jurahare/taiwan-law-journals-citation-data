@@ -49,6 +49,8 @@ Structured data of the _Law Journals Citation Style Guide_ (non-official transla
 | `id`        | 本專案所用的代碼，供程式辨識                                                     |
 | `name`      | 期刊名稱                                                                         |
 | `sourceURI` | 該刊公告《凡例》的網址。中研院法學期刊的檔名原本就是 `example.pdf`，並非佔位文字 |
+| `issn`      | ISSN                                                                             |
+| `doi`       | 期刊的 DOI；沒有者為 `null`                                                      |
 
 ## 使用方式
 

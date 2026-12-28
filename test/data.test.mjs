@@ -135,12 +135,25 @@ test('format templates belong to existing rules', () => {
   }
 })
 
+/** Whether the last character of an ISSN matches its check digit. */
+const isValidIssn = (issn) => {
+  if (!/^\d{4}-\d{3}[\dX]$/.test(issn)) return false
+  const digits = [...issn.replace('-', '')].map((c) => (c === 'X' ? 10 : Number(c)))
+  return digits.reduce((sum, digit, i) => sum + digit * (8 - i), 0) % 11 === 0
+}
+
 test('journals have the expected fields and unique ids', () => {
   for (const journal of journals) {
-    assert.deepEqual(Object.keys(journal), ['id', 'name', 'sourceURI'], journal.id)
+    assert.deepEqual(Object.keys(journal), ['id', 'name', 'sourceURI', 'issn', 'doi'], journal.id)
     assert.match(journal.id, /^[A-Z]+$/)
     assert.ok(isText(journal.name), journal.id)
     assert.match(journal.sourceURI, /^https?:\/\//, journal.id)
+    assert.ok(isValidIssn(journal.issn), `${journal.id}: ISSN ${journal.issn}`)
+    if (journal.doi !== null) {
+      assert.match(journal.doi, /^(https:\/\/doi\.org\/)?10\.\d{4,}(\/\S+)?$/, journal.id)
+    }
   }
-  assert.equal(new Set(journals.map(({ id }) => id)).size, journals.length)
+  for (const key of ['id', 'issn']) {
+    assert.equal(new Set(journals.map((journal) => journal[key])).size, journals.length, key)
+  }
 })
