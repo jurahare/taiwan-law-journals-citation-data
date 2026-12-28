@@ -1,5 +1,5 @@
 {
-  "description": "本檔不是《凡例》原文。format 以條號為鍵，用 {$variableName} 標記CSL風格之引註變數，是本專案對各該規則格式的拆解，僅供製作引註工具時參考；如與 citation-style.json 不一致，以後者為準。",
+  "description": "本檔不是《凡例》原文。format 以條號為鍵，用 {$variableName} 標記CSL風格之引註變數，是本專案對各該規則格式的拆解，僅供製作引註工具時參考；如與 citation-style.json 不一致，以後者為準。本檔已凍結，不再增補；部分變數名稱含中文說明，不保證可由程式解析。",
   "format": {
     "2.6": "{$court}{$rocYear}年{$caseType}字第{$number}號{$judgmentType}。或　{$court}{$rocYear}年度第{$number}次{$meetingType}會議。",
     "2.7.1": "{$author}，{$title}，{$journal}，{$volume}卷{$issue}期，頁{$page}，{$year}年。",

@@ -8,11 +8,11 @@ Structured data of the _Law Journals Citation Style Guide_ (non-official transla
 
 ## 檔案
 
-| 檔案                                                     | 內容                                                       |
-| -------------------------------------------------------- | ---------------------------------------------------------- |
-| [`data/citation-style.json`](data/citation-style.json)   | 《凡例》規則，包含格式說明、範例，以及本專案所為更正或註記 |
-| [`data/citation-format.json`](data/citation-format.json) | 以變數標記的格式樣板，由本專案自行解析，不是《凡例》原文   |
-| [`docs/DIFF.md`](docs/DIFF.md)                           | 四本期刊各自公告的版本，與通用版的差異                     |
+| 檔案                                                     | 內容                                                                       |
+| -------------------------------------------------------- | -------------------------------------------------------------------------- |
+| [`data/citation-style.json`](data/citation-style.json)   | 《凡例》規則，包含格式說明、範例，以及本專案所為更正或註記                 |
+| [`data/citation-format.json`](data/citation-format.json) | 以變數標記的格式樣板，由本專案自行解析，不是《凡例》原文。已凍結，不再增補 |
+| [`docs/DIFF.md`](docs/DIFF.md)                           | 四本期刊各自公告的版本，與通用版的差異                                     |
 
 ## 規則的欄位
 
