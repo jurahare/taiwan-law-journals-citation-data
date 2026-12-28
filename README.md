@@ -55,7 +55,7 @@ Structured data of the _Law Journals Citation Style Guide_ (non-official transla
 ## 使用方式
 
 ```sh
-pnpm add github:jurahare/taiwan-law-journals-citation-data#v1.1.2
+pnpm add github:jurahare/taiwan-law-journals-citation-data#v1.2.0
 ```
 
 ```js
